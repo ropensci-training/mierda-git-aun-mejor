@@ -25,7 +25,7 @@ format:
 
 
 ::: {.absolute left="5%" bottom="2%"  style="font-size:1em; padding: 0.0em 0.2em; background-color: rgba(255, 255, 255, .8);"}
-Maëlle Salmon <https://miercoles-git-mejor.netlify.app/>
+Maëlle Salmon <https://git-miercoles-rsla26.netlify.app/>
 :::
 
 ::: {.notes}
@@ -354,7 +354,7 @@ Aprender a salir de situaciones de miércoles.
 ¡Gracias! :blue_heart:
 Gracias a Yanina Bellini Saibene y a RSLA26 en particular Luis Verde Arregoitia.
 
-<https://miercoles-git-aun-mejor.netlify.app/>
+<https://git-miercoles-rsla26.netlify.app/>
 
 <https://docs.ropensci.org/saperlipopette/>
 :::
