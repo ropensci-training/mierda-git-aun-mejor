@@ -46,9 +46,11 @@ rolls https://www.pexels.com/photo/toilet-paper-rolls-wrapped-in-different-color
 
 ## ¿Difícil o no?
 
+. . .
+
 > "Git no es precisamente la tecnología más fácil de usar del mundo, pero vos podés programar. Pudiste aprender al menos un lenguaje de programación. En comparación con eso, aprender lo básico de Git es fácil."
 
-Traducción Mark Seemann en [“Code that Fits in Your Head”](https://www.oreilly.com/library/view/code-that-fits/9780137464302/)
+Traducción de Mark Seemann en [“Code that Fits in Your Head”](https://www.oreilly.com/library/view/code-that-fits/9780137464302/)
 
 ## Pero... {.center}
 
